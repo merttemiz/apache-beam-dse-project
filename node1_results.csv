@@ -1,0 +1,2 @@
+node_name,start_id,end_id,total_records,processed_sensor_records,execution_time_seconds,throughput_records_per_second
+node1,0,5000,5000,2500,8.4733,590.09
